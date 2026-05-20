@@ -1,4 +1,5 @@
-package com.pluaralsight;
+package com.pluralsight.finance;
+
 //Abstract class because don't want to create generic accounts
 public abstract class Account implements Valuable {
 

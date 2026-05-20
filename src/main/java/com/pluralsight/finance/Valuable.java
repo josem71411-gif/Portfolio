@@ -1,4 +1,4 @@
-package com.pluaralsight;
+package com.pluralsight.finance;
 
 public interface Valuable {
 

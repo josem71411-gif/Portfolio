@@ -1,4 +1,5 @@
-package com.pluaralsight;
+package com.pluralsight.finance;
+
 //Gold is a fixed asset, so child class for FixedAsset
 public class Gold extends FixedAsset {
 
@@ -6,15 +7,14 @@ public class Gold extends FixedAsset {
     //gold-specific field
     private double weight;
 
-
+    private static final double goldPerOunce = 2400;
     //Constructor
     public Gold(String name,
-                double marketValue,
                 double weight) {
 
 
         //Calling FixedAsset
-        super(name, marketValue);
+        super(name, 0);
         this.weight = weight;
     }
 
@@ -25,6 +25,6 @@ public class Gold extends FixedAsset {
     //Override the getValue
     @Override
     public double getValue(){
-        return getMarketValue();
+        return weight * goldPerOunce;
     }
 }

@@ -1,4 +1,5 @@
-package com.pluaralsight;
+package com.pluralsight.finance;
+
 //          Abstract class
 public abstract class FixedAsset implements Valuable {
 //          Common fields shared by fixed assets

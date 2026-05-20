@@ -1,6 +1,7 @@
-package com.pluaralsight;
+package com.pluralsight.finance;
+
 // Child class
-public class Jewelry extends FixedAsset{
+public class Jewelry extends FixedAsset {
     //Specific property for jewelery
     private double karat;
     //Constructor
